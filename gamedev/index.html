@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kevin Reinhard Hasim — Game Development</title>
+  <meta name="description" content="Game development portfolio of Kevin Reinhard Hasim. Creator of Mini Bar Heroes, a Unity desktop-overlay idle battler.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Press+Start+2P&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Crect width='8' height='8' fill='%230f1020'/%3E%3Crect x='2' y='1' width='4' height='2' fill='%237a3b2e'/%3E%3Crect x='2' y='3' width='4' height='1' fill='%23f1c7a0'/%3E%3Crect x='2' y='4' width='4' height='2' fill='%23d9463b'/%3E%3Crect x='2' y='6' width='1' height='2' fill='%23343a5c'/%3E%3Crect x='5' y='6' width='1' height='2' fill='%23343a5c'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#featured" data-i18n="skip">Skip to projects</a>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Home"><span class="brand-mark">KH</span><span class="brand-name">Kevin · Game Dev</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#featured" data-i18n="nav.featured">Mini Bar Heroes</a>
+      <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#skills" data-i18n="nav.skills">Loadout</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="toggles">
+      <a class="chip" href="../" data-i18n="pro">Professional profile</a>
+      <button class="chip" id="langToggle" type="button" aria-label="Switch language"><span data-lang="en">EN</span><span data-lang="id">ID</span></button>
+      <button class="chip" id="quickToggle" type="button" aria-pressed="false"><span class="dot" aria-hidden="true"></span><span data-i18n="quick">Quick mode</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="section hero" data-stage="home">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="home.eyebrow">Full-stack &amp; game programmer</p>
+        <h1>Kevin Reinhard<br><span class="accent">Hasim</span></h1>
+        <p class="lead" data-i18n="home.lead">I build web apps end to end and games that live somewhere unexpected — like the strip of desktop right above your taskbar.</p>
+        <div class="cta">
+          <a class="btn btn-gold" href="#featured" data-i18n="home.cta1">See the flagship project</a>
+          <a class="btn" href="#contact" data-i18n="home.cta2">Get in touch</a>
+        </div>
+        <p class="hint game-only"><kbd>←</kbd> <kbd>→</kbd> <span data-i18n="home.hint">walk the hero below to travel the page, or click a portal.</span></p>
+      </div>
+
+      <aside class="statcard" aria-label="Character sheet">
+        <div class="statcard-head">
+          <canvas id="portrait" width="10" height="14" aria-hidden="true"></canvas>
+          <div>
+            <p class="pixel small" data-i18n="card.title">Character sheet</p>
+            <p class="statcard-name">Kevin Reinhard Hasim</p>
+            <p class="muted" data-i18n="card.level">Final-year Informatics student</p>
+          </div>
+        </div>
+        <dl class="stats">
+          <div><dt data-i18n="card.class">Class</dt><dd data-i18n="card.classv">Full-stack · Game programmer</dd></div>
+          <div><dt data-i18n="card.guild">Guild</dt><dd>Universitas Tarumanagara</dd></div>
+          <div><dt data-i18n="card.quest">Main quest</dt><dd data-i18n="card.questv">Mini Bar Heroes (thesis)</dd></div>
+          <div><dt data-i18n="card.status">Status</dt><dd class="ok" data-i18n="card.statusv">Open to work</dd></div>
+        </dl>
+      </aside>
+    </section>
+
+    <section id="featured" class="section" data-stage="featured">
+      <header class="section-head">
+        <p class="pixel small gold" data-i18n="feat.tag">Flagship · Thesis project</p>
+        <h2>Mini Bar Heroes</h2>
+        <p class="lead" data-i18n="feat.lead">An idle auto-battler that runs as a transparent, always-on-top strip above the Windows taskbar. Your heroes keep fighting while you keep working.</p>
+      </header>
+
+      <div class="desktop" role="img" aria-label="Illustration: the game strip sitting on a Windows desktop above the taskbar">
+        <div class="desk-window w1"><div class="desk-bar"><i></i><i></i><i></i><span>report.docx</span></div><div class="desk-lines"><b></b><b></b><b style="width:62%"></b><b></b><b style="width:48%"></b></div></div>
+        <div class="desk-window w2"><div class="desk-bar"><i></i><i></i><i></i><span>TaskbarOverlay.cs</span></div><div class="desk-lines code"><b style="width:40%"></b><b style="width:70%"></b><b style="width:55%"></b><b style="width:80%"></b></div></div>
+        <img class="desk-strip" src="../assets/mbh-arena.png" alt="Mini Bar Heroes arena strip with heroes fighting enemies" width="1220" height="180">
+        <span class="desk-callout" data-i18n="feat.callout">the game lives here</span>
+        <div class="desk-taskbar"><span></span><span></span><span></span><span></span><em>22:51</em></div>
+      </div>
+
+      <div class="facts">
+        <div class="fact"><strong>13.5k</strong><span data-i18n="feat.f1">lines of C#</span></div>
+        <div class="fact"><strong>Unity 6</strong><span data-i18n="feat.f2">URP 2D · Input System</span></div>
+        <div class="fact"><strong>5</strong><span data-i18n="feat.f3">code layers: Core, Battle, Presentation, Platform, UI</span></div>
+        <div class="fact"><strong>1</strong><span data-i18n="feat.f4">strip, 1220 × 180 px, click-through elsewhere</span></div>
+      </div>
+
+      <h3 class="subhead" data-i18n="feat.challenges">Engineering challenges</h3>
+      <div class="challenges">
+        <article class="challenge">
+          <p class="pixel small gold">01</p>
+          <h4 data-i18n="c1.t">A window you can see through</h4>
+          <p data-i18n="c1.b">Per-pixel transparency via DWM composition, so even half-transparent sprite edges blend with the desktop. That meant D3D11, HDR-off cameras, and grabbing the window handle by process.</p>
+        </article>
+        <article class="challenge">
+          <p class="pixel small gold">02</p>
+          <h4 data-i18n="c2.t">Clicks that pass through</h4>
+          <p data-i18n="c2.b">The window reads the pixel under the cursor. Where it is transparent, it sets WS_EX_TRANSPARENT so the click reaches the app behind it; over the strip or a menu, buttons work as usual.</p>
+        </article>
+        <article class="challenge">
+          <p class="pixel small gold">03</p>
+          <h4 data-i18n="c3.t">Balance you can audit</h4>
+          <p data-i18n="c3.b">Every balance constant in code cites the thesis table it comes from: three hero classes, Portal stages at three difficulties, 7-slot equipment, 6-gem sockets, Cube crafting, and pets.</p>
+        </article>
+        <article class="challenge">
+          <p class="pixel small gold">04</p>
+          <h4 data-i18n="c4.t">Tested without opening the editor</h4>
+          <p data-i18n="c4.b">An editor menu writes the whole object tree into the scene, and a batchmode validator plus screenshot harness check the game headlessly, including a check that the UI stays fully in Indonesian.</p>
+        </article>
+      </div>
+
+      <div class="gallery">
+        <figure><img src="../assets/mbh-status-flat.jpg" alt="Status and Pahlawan windows open above the arena strip" loading="lazy" width="1220" height="780"><figcaption data-i18n="g1">Status and hero windows: stats, equipment, and inventory</figcaption></figure>
+        <figure><img src="../assets/mbh-portal-flat.jpg" alt="Portal window with the stage map" loading="lazy" width="1220" height="780"><figcaption data-i18n="g2">Portal: stage map with three difficulties</figcaption></figure>
+        <figure><img src="../assets/mbh-cube-flat.jpg" alt="Cube window for combining items" loading="lazy" width="1220" height="780"><figcaption data-i18n="g3">Cube: combine six items into one of higher rarity</figcaption></figure>
+        <figure><img src="../assets/mbh-settings-flat.jpg" alt="Settings window with display scale and always-on-top options" loading="lazy" width="1220" height="780"><figcaption data-i18n="g4">Settings: launch with Windows, display scale, always on top</figcaption></figure>
+      </div>
+
+      <div class="tags"><span>C#</span><span>Unity 6</span><span>URP 2D</span><span>Win32 / DWM</span><span>Editor scripting</span><span>Game design</span></div>
+      <p class="note"><span class="lock" aria-hidden="true">■</span> <span data-i18n="feat.private">Source code stays private until the thesis defense. Walkthroughs are available on request.</span></p>
+    </section>
+
+    <section id="projects" class="section" data-stage="projects">
+      <header class="section-head">
+        <p class="pixel small gold" data-i18n="proj.tag">Side quests</p>
+        <h2 data-i18n="proj.title">Web and app projects</h2>
+      </header>
+      <div class="cards">
+        <article class="card">
+          <p class="card-kind" data-i18n="p1.kind">Full-stack · Course final project</p>
+          <h3>ChefTrack</h3>
+          <p data-i18n="p1.b">Restaurant management system: menu and order handling, a waiting-order queue, and an admin dashboard with sales data. Image uploads go to Cloudinary, and the whole stack ships as a Docker image deployable to Render.</p>
+          <div class="tags"><span>PHP</span><span>PostgreSQL</span><span>JavaScript</span><span>Docker</span><span>Render</span><span>Cloudinary</span></div>
+          <a class="card-link" href="https://github.com/KevinReinhardHasim/ChefTrack" target="_blank" rel="noopener" data-i18n="code">View code</a>
+        </article>
+        <article class="card">
+          <p class="card-kind" data-i18n="p2.kind">Backend · REST API</p>
+          <h3>Express + MongoDB API</h3>
+          <p data-i18n="p2.b">REST API with authentication and transactions, organized as route, controller, service, repository, and validator layers, with migrations, ESLint, and Prettier.</p>
+          <div class="tags"><span>Node.js</span><span>Express</span><span>MongoDB</span></div>
+          <a class="card-link" href="https://github.com/KevinReinhardHasim/node-express-mongodb-example" target="_blank" rel="noopener" data-i18n="code">View code</a>
+        </article>
+        <article class="card">
+          <p class="card-kind" data-i18n="p3.kind">Mobile · Cross-platform</p>
+          <h3 data-i18n="p3.t">Quiz app</h3>
+          <p data-i18n="p3.b">Quiz application built with Flutter for Android and desktop from a single Dart codebase.</p>
+          <div class="tags"><span>Flutter</span><span>Dart</span></div>
+          <a class="card-link" href="https://github.com/KevinReinhardHasim/quizmoprog" target="_blank" rel="noopener" data-i18n="code">View code</a>
+        </article>
+        <article class="card">
+          <p class="card-kind" data-i18n="p4.kind">Frontend · Multi-page site</p>
+          <h3 data-i18n="p4.t">Subscription website</h3>
+          <p data-i18n="p4.b">Multi-page website with about, contact, and subscription-tier pages, written in plain HTML and CSS.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span></div>
+          <a class="card-link" href="https://github.com/KevinReinhardHasim/tugasfrontendweb" target="_blank" rel="noopener" data-i18n="code">View code</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section" data-stage="skills">
+      <header class="section-head">
+        <p class="pixel small gold" data-i18n="skills.tag">Equipment</p>
+        <h2 data-i18n="skills.title">Loadout</h2>
+        <p class="lead" data-i18n="skills.lead">Tools I have shipped real projects with. Hover a slot to see where it was used.</p>
+      </header>
+      <div class="loadout">
+        <div class="slot-group">
+          <p class="slot-title" data-i18n="skills.weapons">Weapons · languages</p>
+          <ul class="slots">
+            <li tabindex="0" data-used="Mini Bar Heroes">C#</li>
+            <li tabindex="0" data-used="ChefTrack · Express API">JavaScript</li>
+            <li tabindex="0" data-used="ChefTrack">PHP</li>
+            <li tabindex="0" data-used="Quiz app">Dart</li>
+            <li tabindex="0" data-used="ChefTrack">SQL</li>
+            <li tabindex="0" data-used="ChefTrack · Subscription site">HTML / CSS</li>
+          </ul>
+        </div>
+        <div class="slot-group">
+          <p class="slot-title" data-i18n="skills.armor">Armor · engines and frameworks</p>
+          <ul class="slots">
+            <li tabindex="0" data-used="Mini Bar Heroes">Unity 6</li>
+            <li tabindex="0" data-used="Express API">Node.js / Express</li>
+            <li tabindex="0" data-used="Quiz app">Flutter</li>
+          </ul>
+        </div>
+        <div class="slot-group">
+          <p class="slot-title" data-i18n="skills.gems">Gems · data and ops</p>
+          <ul class="slots">
+            <li tabindex="0" data-used="ChefTrack">PostgreSQL</li>
+            <li tabindex="0" data-used="Express API">MongoDB</li>
+            <li tabindex="0" data-used="ChefTrack">Docker</li>
+            <li tabindex="0" data-used="ChefTrack">Render</li>
+            <li tabindex="0" data-used="all projects">Git / GitHub</li>
+          </ul>
+        </div>
+      </div>
+      <p class="slot-readout" id="slotReadout" aria-live="polite">&nbsp;</p>
+    </section>
+
+
+    <section id="contact" class="section contact" data-stage="contact">
+      <p class="pixel small gold" data-i18n="contact.tag">Party invite</p>
+      <h2 data-i18n="contact.title">Recruit me into your party</h2>
+      <p class="lead" data-i18n="contact.lead">I'm looking for full-stack or game programmer roles. Email me or reach out on LinkedIn.</p>
+      <div class="cta">
+        <a class="btn btn-gold" href="mailto:kevinhasim123@gmail.com">kevinhasim123@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/kevinreinhardmhasim/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/KevinReinhardHasim" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://kevinreinhardhasim.itch.io" target="_blank" rel="noopener">itch.io</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot"><span>© 2026 Kevin Reinhard Hasim</span><span data-i18n="foot">Hand-built with HTML, CSS, and a canvas. No framework.</span></footer>
+
+  <div class="gamebar" id="gamebar">
+    <canvas id="world" aria-label="Mini game: a pixel hero walks along the page. Use left and right arrow keys or click a portal." role="img"></canvas>
+    <div class="hud">
+      <span class="hud-box"><b id="stageLabel">1-1</b> <span id="stageName">Home</span></span>
+      <span class="hud-box gold">GOLD <b id="gold">0</b></span>
+    </div>
+    <div class="portals" id="portals"></div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

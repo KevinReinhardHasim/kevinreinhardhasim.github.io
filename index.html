@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kevin Reinhard Hasim — Full-Stack Developer & Game Programmer</title>
+  <meta name="description" content="Kevin Reinhard Hasim, Informatics student at Universitas Tarumanagara. Full-stack web development and game programming with Unity and C#.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d4ed8'/%3E%3Ctext x='16' y='21.5' font-family='Arial' font-weight='700' font-size='14' fill='white' text-anchor='middle'%3EKH%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#projects" data-i18n="skip">Skip to projects</a>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="logo" href="#top"><span class="logo-full">Kevin Reinhard Hasim</span><span class="logo-short" aria-hidden="true">KH</span></a>
+      <nav class="links" aria-label="Sections">
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#education" data-i18n="nav.education">Education</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <button class="lang" id="langToggle" type="button" aria-label="Switch language"><span data-lang="en">EN</span> / <span data-lang="id">ID</span></button>
+      <a class="gd" href="gamedev/" data-i18n="nav.gamedev">Game dev portfolio ↗</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="wrap hero">
+      <div>
+        <p class="kicker" data-i18n="hero.kicker">Full-Stack Developer · Game Programmer</p>
+        <h1>Kevin Reinhard Hasim</h1>
+        <p class="summary" data-i18n="hero.summary">Informatics student at Universitas Tarumanagara. I build web applications end to end, from databases and REST APIs to the interface, and I program games in Unity and C#.</p>
+        <div class="btns">
+          <a class="btn btn-dark" href="mailto:kevinhasim123@gmail.com" data-i18n="hero.contact">Contact me</a>
+          <a class="btn" id="cvBtn" href="cv.pdf" download hidden data-i18n="hero.cv">Download CV</a>
+          <a class="btn" href="#projects" data-i18n="hero.projects">View projects</a>
+        </div>
+        <ul class="social">
+          <li><a href="https://github.com/KevinReinhardHasim" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/kevinreinhardmhasim/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="mailto:kevinhasim123@gmail.com">kevinhasim123@gmail.com</a></li>
+        </ul>
+      </div>
+      <div class="avatar" aria-hidden="true">KH</div>
+    </section>
+
+    <section id="projects" class="band soft">
+      <div class="wrap">
+        <h2 data-i18n="proj.title">Selected projects</h2>
+        <p class="sub" data-i18n="proj.sub">Web, backend, mobile, and game projects from coursework and my thesis.</p>
+
+        <article class="featured">
+          <img src="assets/mbh-portal-flat.jpg" alt="Mini Bar Heroes: hero and portal windows open above the arena strip" width="1220" height="780">
+          <div class="featured-body">
+            <p class="tag" data-i18n="p0.tag">Thesis · Game</p>
+            <h3>Mini Bar Heroes</h3>
+            <p data-i18n="p0.b1">An idle auto-battler that runs as a transparent, always-on-top strip above the Windows taskbar, so a party of heroes keeps fighting while you work.</p>
+            <ul class="points">
+              <li data-i18n="p0.l1">Per-pixel transparency and per-pixel click-through using the Win32 and DWM APIs</li>
+              <li data-i18n="p0.l2">Data-driven balance: every constant traces back to a table in the thesis</li>
+              <li data-i18n="p0.l3">About 13,500 lines of C# in five layers, checked by a headless validator</li>
+            </ul>
+            <div class="chips"><span>C#</span><span>Unity 6</span><span>Win32 API</span><span>Game design</span></div>
+            <div class="card-links">
+              <a href="gamedev/#featured" data-i18n="p0.case">Read the case study →</a>
+              <span class="muted" data-i18n="p0.private">Source code private until the thesis defense</span>
+            </div>
+          </div>
+        </article>
+
+        <div class="cards">
+          <article class="card">
+            <p class="tag" data-i18n="p1.tag">Full-stack</p>
+            <h3>ChefTrack</h3>
+            <p data-i18n="p1.b">Restaurant management system with menu and order handling, a waiting-order queue, and an admin dashboard with sales data. Image uploads go to Cloudinary; the stack ships as a Docker image deployable to Render.</p>
+            <div class="chips"><span>PHP</span><span>PostgreSQL</span><span>JavaScript</span><span>Docker</span></div>
+            <a class="more" href="https://github.com/KevinReinhardHasim/ChefTrack" target="_blank" rel="noopener" data-i18n="code">View code →</a>
+          </article>
+          <article class="card">
+            <p class="tag" data-i18n="p2.tag">Backend</p>
+            <h3>Express + MongoDB REST API</h3>
+            <p data-i18n="p2.b">REST API with authentication and transactions, structured as route, controller, service, repository, and validator layers, with migrations, ESLint, and Prettier.</p>
+            <div class="chips"><span>Node.js</span><span>Express</span><span>MongoDB</span></div>
+            <a class="more" href="https://github.com/KevinReinhardHasim/node-express-mongodb-example" target="_blank" rel="noopener" data-i18n="code">View code →</a>
+          </article>
+          <article class="card">
+            <p class="tag" data-i18n="p3.tag">Mobile</p>
+            <h3 data-i18n="p3.t">Quiz app</h3>
+            <p data-i18n="p3.b">Cross-platform quiz application built with Flutter for Android and desktop from a single Dart codebase.</p>
+            <div class="chips"><span>Flutter</span><span>Dart</span></div>
+            <a class="more" href="https://github.com/KevinReinhardHasim/quizmoprog" target="_blank" rel="noopener" data-i18n="code">View code →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="band">
+      <div class="wrap">
+        <h2 data-i18n="skills.title">Skills</h2>
+        <p class="sub" data-i18n="skills.sub">Technologies I have used in real projects.</p>
+        <div class="skills">
+          <div class="skill"><h3 data-i18n="skills.lang">Languages</h3><div class="chips"><span>C#</span><span>JavaScript</span><span>PHP</span><span>Dart</span><span>SQL</span><span>HTML / CSS</span></div></div>
+          <div class="skill"><h3 data-i18n="skills.fw">Frameworks and engines</h3><div class="chips"><span>Unity 6</span><span>Node.js</span><span>Express</span><span>Flutter</span></div></div>
+          <div class="skill"><h3 data-i18n="skills.data">Data and DevOps</h3><div class="chips"><span>PostgreSQL</span><span>MongoDB</span><span>Docker</span><span>Render</span></div></div>
+          <div class="skill"><h3 data-i18n="skills.tools">Tools</h3><div class="chips"><span>Git</span><span>GitHub</span><span>VS Code</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="band soft">
+      <div class="wrap">
+        <h2 data-i18n="edu.title">Education</h2>
+        <div class="edu">
+          <p class="years" data-i18n="edu.years">2023 – 2027 (expected)</p>
+          <div>
+            <h3>Universitas Tarumanagara</h3>
+            <p data-i18n="edu.degree">Bachelor of Informatics Engineering (S1 Teknik Informatika)</p>
+            <p class="muted" data-i18n="edu.thesis">Thesis: Mini Bar Heroes, an idle game that runs as a desktop overlay, built in Unity.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <div class="banner">
+          <div>
+            <h2 data-i18n="banner.title">Looking for my game development work?</h2>
+            <p data-i18n="banner.b">A separate, more playful portfolio with the full Mini Bar Heroes case study, engineering notes, and screenshots.</p>
+          </div>
+          <a class="btn btn-light" href="gamedev/" data-i18n="banner.cta">Open game dev portfolio ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="band soft contact">
+      <div class="wrap">
+        <h2 data-i18n="contact.title">Let's work together</h2>
+        <p class="sub" data-i18n="contact.sub">Open to full-stack developer and game programmer roles.</p>
+        <a class="mail" href="mailto:kevinhasim123@gmail.com">kevinhasim123@gmail.com</a>
+        <div class="btns center">
+          <a class="btn btn-dark" href="mailto:kevinhasim123@gmail.com" data-i18n="contact.email">Email me</a>
+          <a class="btn" href="https://www.linkedin.com/in/kevinreinhardmhasim/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/KevinReinhardHasim" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <span>© 2026 Kevin Reinhard Hasim</span>
+    <a href="gamedev/" data-i18n="foot.gd">Game dev portfolio</a>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
