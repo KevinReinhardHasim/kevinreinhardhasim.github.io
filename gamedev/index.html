@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Press+Start+2P&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <script src="../theme.js"></script>
   <link rel="stylesheet" href="style.css">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Crect width='8' height='8' fill='%230f1020'/%3E%3Crect x='2' y='1' width='4' height='2' fill='%237a3b2e'/%3E%3Crect x='2' y='3' width='4' height='1' fill='%23f1c7a0'/%3E%3Crect x='2' y='4' width='4' height='2' fill='%23d9463b'/%3E%3Crect x='2' y='6' width='1' height='2' fill='%23343a5c'/%3E%3Crect x='5' y='6' width='1' height='2' fill='%23343a5c'/%3E%3C/svg%3E">
 </head>
@@ -19,11 +20,18 @@
     <nav class="nav" aria-label="Sections">
       <a href="#featured" data-i18n="nav.featured">Mini Bar Heroes</a>
       <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#quests" data-i18n="nav.quests">Quest log</a>
       <a href="#skills" data-i18n="nav.skills">Loadout</a>
+      <a href="#academy" data-i18n="nav.academy">Academy</a>
       <a href="#contact" data-i18n="nav.contact">Contact</a>
     </nav>
     <div class="toggles">
-      <a class="chip" href="../" data-i18n="pro">Professional profile</a>
+      <a class="chip chip-3d" href="../gamedev-3d/"><span aria-hidden="true">◆</span> <span data-i18n="to3d">3D world</span></a>
+      <nav class="site-switch" aria-label="Portfolio">
+        <a href="../" data-i18n="sw.pro">Professional</a>
+        <a href="../gamedev-3d/" aria-current="page">Game Dev</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" type="button"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
       <button class="chip" id="langToggle" type="button" aria-label="Switch language"><span data-lang="en">EN</span><span data-lang="id">ID</span></button>
       <button class="chip" id="quickToggle" type="button" aria-pressed="false"><span class="dot" aria-hidden="true"></span><span data-i18n="quick">Quick mode</span></button>
     </div>
@@ -38,24 +46,25 @@
         <div class="cta">
           <a class="btn btn-gold" href="#featured" data-i18n="home.cta1">See the flagship project</a>
           <a class="btn" href="#contact" data-i18n="home.cta2">Get in touch</a>
+          <a class="btn" id="cvBtn" download hidden data-i18n="cv">Download CV</a>
         </div>
         <p class="hint game-only"><kbd>←</kbd> <kbd>→</kbd> <span data-i18n="home.hint">walk the hero below to travel the page, or click a portal.</span></p>
       </div>
 
       <aside class="statcard" aria-label="Character sheet">
         <div class="statcard-head">
-          <canvas id="portrait" width="10" height="14" aria-hidden="true"></canvas>
+          <canvas id="portrait" width="140" height="200" aria-hidden="true"></canvas>
           <div>
             <p class="pixel small" data-i18n="card.title">Character sheet</p>
-            <p class="statcard-name">Kevin Reinhard Hasim</p>
-            <p class="muted" data-i18n="card.level">Final-year Informatics student</p>
+            <p class="statcard-name" data-site="name">Kevin Reinhard Hasim</p>
+            <p class="muted" data-site="studentLine">Final-year Informatics Engineering student</p>
           </div>
         </div>
         <dl class="stats">
           <div><dt data-i18n="card.class">Class</dt><dd data-i18n="card.classv">Full-stack · Game programmer</dd></div>
-          <div><dt data-i18n="card.guild">Guild</dt><dd>Universitas Tarumanagara</dd></div>
+          <div><dt data-i18n="card.guild">Guild</dt><dd data-site="university">Universitas Tarumanagara</dd></div>
           <div><dt data-i18n="card.quest">Main quest</dt><dd data-i18n="card.questv">Mini Bar Heroes (thesis)</dd></div>
-          <div><dt data-i18n="card.status">Status</dt><dd class="ok" data-i18n="card.statusv">Open to work</dd></div>
+          <div><dt data-i18n="card.status">Status</dt><dd class="ok" data-site="status">Open to work</dd></div>
         </dl>
       </aside>
     </section>
@@ -120,9 +129,19 @@
     <section id="projects" class="section" data-stage="projects">
       <header class="section-head">
         <p class="pixel small gold" data-i18n="proj.tag">Side quests</p>
-        <h2 data-i18n="proj.title">Web and app projects</h2>
+        <h2 data-i18n="proj.title">Game, web, and app projects</h2>
       </header>
       <div class="cards">
+        <article class="card wide">
+          <p class="card-kind" data-i18n="p0.kind">Game · Browser</p>
+          <h3>Tetr1s</h3>
+          <p data-i18n="p0.b">Block-stacking game with three modes: the board flips upside down every 7 pieces, a 30-floor dungeon where line clears fight fantasy monsters, and two-player versus on one keyboard. Plays in the browser on laptops and phones.</p>
+          <div class="tags"><span>JavaScript</span><span>Canvas</span><span>Web Audio</span><span>Game design</span></div>
+          <div class="card-actions">
+            <a class="card-link" href="https://kevinreinhardhasim.github.io/tetr1s/" target="_blank" rel="noopener" data-i18n="play">Play in browser</a>
+            <a class="card-link" href="https://github.com/KevinReinhardHasim/tetr1s" target="_blank" rel="noopener" data-i18n="code">View code</a>
+          </div>
+        </article>
         <article class="card">
           <p class="card-kind" data-i18n="p1.kind">Full-stack · Course final project</p>
           <h3>ChefTrack</h3>
@@ -152,6 +171,18 @@
           <a class="card-link" href="https://github.com/KevinReinhardHasim/tugasfrontendweb" target="_blank" rel="noopener" data-i18n="code">View code</a>
         </article>
       </div>
+    </section>
+
+    <section id="quests" class="section" data-stage="quests">
+      <header class="section-head">
+        <p class="pixel small gold" data-i18n="quests.tag">Quest log</p>
+        <h2 data-i18n="quests.title">Experience</h2>
+        <p class="lead" data-i18n="quests.lead">Main quests are paid work; guild quests are the organisations I help run.</p>
+      </header>
+      <h3 class="subhead" data-i18n="quests.main">Main quests</h3>
+      <div class="quest-list" id="questWork"></div>
+      <h3 class="subhead" data-i18n="quests.guild">Guild quests</h3>
+      <div class="quest-list" id="questGuild"></div>
     </section>
 
     <section id="skills" class="section" data-stage="skills">
@@ -195,15 +226,39 @@
     </section>
 
 
+    <section id="academy" class="section" data-stage="academy">
+      <header class="section-head">
+        <p class="pixel small gold" data-i18n="academy.tag">Academy</p>
+        <h2 data-i18n="academy.title">Education and languages</h2>
+      </header>
+      <div class="academy">
+        <div class="quest-list" id="eduList"></div>
+        <div class="quest academy-langs">
+          <p class="quest-kind" data-i18n="academy.langs">Spoken languages</p>
+          <div id="langBars"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="secret" class="section" data-stage="secret" hidden>
+      <header class="section-head">
+        <p class="pixel small gold" data-i18n="secret.tag">Unlocked at 1000 gold</p>
+        <h2 data-i18n="secret.title">Secret notes</h2>
+        <p class="lead" data-i18n="secret.lead">Behind the scenes of Mini Bar Heroes: the problems that took the longest to solve.</p>
+      </header>
+      <div class="challenges" id="secretNotes"></div>
+    </section>
+
     <section id="contact" class="section contact" data-stage="contact">
       <p class="pixel small gold" data-i18n="contact.tag">Party invite</p>
       <h2 data-i18n="contact.title">Recruit me into your party</h2>
       <p class="lead" data-i18n="contact.lead">I'm looking for full-stack or game programmer roles. Email me or reach out on LinkedIn.</p>
       <div class="cta">
-        <a class="btn btn-gold" href="mailto:kevinhasim123@gmail.com">kevinhasim123@gmail.com</a>
-        <a class="btn" href="https://www.linkedin.com/in/kevinreinhardmhasim/" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn" href="https://github.com/KevinReinhardHasim" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn" href="https://kevinreinhardhasim.itch.io" target="_blank" rel="noopener">itch.io</a>
+        <a class="btn btn-gold" href="mailto:kevinhasim123@gmail.com" data-site-mail="text">kevinhasim123@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/kevinreinhardmhasim/" target="_blank" rel="noopener" data-site-href="linkedin">LinkedIn</a>
+        <a class="btn" href="https://github.com/KevinReinhardHasim" target="_blank" rel="noopener" data-site-href="github">GitHub</a>
+        <a class="btn" href="https://kevinreinhardhasim.itch.io" target="_blank" rel="noopener" data-site-href="itch">itch.io</a>
+        <a class="btn" href="https://www.instagram.com/kevinreinhard16/" target="_blank" rel="noopener" data-site-href="instagram">Instagram</a>
       </div>
     </section>
   </main>
@@ -214,11 +269,31 @@
     <canvas id="world" aria-label="Mini game: a pixel hero walks along the page. Use left and right arrow keys or click a portal." role="img"></canvas>
     <div class="hud">
       <span class="hud-box"><b id="stageLabel">1-1</b> <span id="stageName">Home</span></span>
-      <span class="hud-box gold">GOLD <b id="gold">0</b></span>
+      <span class="hud-box gold">Gold <b id="gold">0</b></span>
+      <span class="hud-box hud-next"><span class="next-row"><span id="nextLabel"></span><b id="nextNum"></b></span><span class="next-track"><span class="next-fill" id="nextFill"></span></span></span>
+      <button class="perk-btn" id="perksOpen" type="button">Perks</button>
     </div>
     <div class="portals" id="portals"></div>
   </div>
 
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <dialog class="perks" id="perksDialog" aria-labelledby="perksTitle">
+    <div class="perks-head">
+      <h2 id="perksTitle">Perks</h2>
+      <button class="perks-close" id="perksClose" type="button" aria-label="Close">✕</button>
+    </div>
+    <p class="perks-sub" id="perksSub"></p>
+    <div class="perks-list" id="perksList"></div>
+    <h3 class="perks-h3" id="skinsTitle">Skins</h3>
+    <div class="skins" id="skinsList"></div>
+    <div class="perks-foot">
+      <p id="perksNote"></p>
+      <button class="perks-reset" id="perksReset" type="button">Reset</button>
+    </div>
+  </dialog>
+
+  <script src="../content.js"></script>
   <script src="main.js"></script>
 </body>
 </html>

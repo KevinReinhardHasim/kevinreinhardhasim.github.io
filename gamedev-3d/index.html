@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kevin Reinhard Hasim — Game Dev</title>
+  <meta name="description" content="3D game development portfolio of Kevin Reinhard Hasim, creator of Mini Bar Heroes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Press+Start+2P&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="shade" aria-hidden="true"></div>
+  <div class="loader" id="loader"><span class="pixel" data-t="loading">Loading 3D world…</span></div>
+
+  <header class="topbar">
+    <a class="brand" href="#s0"><span class="brand-mark">KH</span><span class="brand-name">Kevin · Game Dev</span></a>
+    <a class="chip chip-2d" href="../gamedev/"><span aria-hidden="true">▤</span> <span data-t="to2d">Full 2D version</span></a>
+    <nav class="site-switch" aria-label="Portfolio">
+      <a href="../" data-t="pro">Professional</a>
+      <a href="./" aria-current="page">Game Dev</a>
+    </nav>
+    <button class="chip" id="langToggle" type="button" aria-label="Switch language"><span data-lang="en">EN</span> <span data-lang="id">ID</span></button>
+  </header>
+
+  <nav class="dots" id="dots" aria-label="Sections"></nav>
+
+  <main>
+    <section class="stage" id="s0">
+      <div class="panel">
+        <p class="eyebrow pixel" data-t="s0.eyebrow">Player 1 · Game programmer</p>
+        <h1><span data-t="s0.hi">Hi, I'm</span> <span class="grad" data-site="first">Kevin</span></h1>
+        <p class="lead" data-t="s0.lead">I build games that live somewhere unexpected — like the strip of desktop right above your taskbar — and the web apps around them.</p>
+        <div class="cta">
+          <a class="btn btn-glow" href="#s1" data-t="s0.cta">Enter the world</a>
+          <a class="btn" href="../gamedev/" data-t="to2d">Full 2D version</a>
+        </div>
+        <p class="hint" data-t="s0.hint">Scroll to fly through the portals. Move your mouse to look around.</p>
+      </div>
+    </section>
+
+    <section class="stage" id="s1">
+      <div class="panel">
+        <p class="eyebrow pixel" data-t="s1.eyebrow">Player stats</p>
+        <h2 data-t="s1.title">Level so far</h2>
+        <p class="lead" data-t="s1.lead">The numbers behind the portfolio, counted up in the hologram.</p>
+        <ul class="points" id="statList"></ul>
+      </div>
+    </section>
+
+    <section class="stage" id="s2">
+      <div class="panel">
+        <p class="eyebrow pixel" data-t="s2.eyebrow">Portal 1 · Thesis project</p>
+        <h2>Mini Bar Heroes</h2>
+        <p class="lead" data-site="featured.text"></p>
+        <ul class="points" id="featPoints"></ul>
+        <div class="tags" id="featTags"></div>
+        <a class="link" href="../gamedev/#featured" data-t="s2.more">Full case study →</a>
+      </div>
+    </section>
+
+    <section class="stage" id="s3">
+      <div class="panel">
+        <p class="eyebrow pixel" data-t="s3.eyebrow">How it plays</p>
+        <h2 data-t="s3.title">A game on your taskbar</h2>
+        <p class="lead" data-t="s3.lead">The heroes fight on a thin strip right above the Windows taskbar. Everything inside the dashed frame is transparent, so you keep working in the apps behind it.</p>
+        <p class="hint" data-t="s3.hint">Clicks on empty space pass straight through to your desktop.</p>
+      </div>
+    </section>
+
+    <section class="stage" id="s4">
+      <div class="panel">
+        <p class="eyebrow pixel" data-t="s4.eyebrow">Game systems</p>
+        <h2 data-t="s4.title">Four systems, one cube</h2>
+        <ul class="points">
+          <li data-t="s4.a">Status and hero: stats, equipment, and inventory</li>
+          <li data-t="s4.b">Portal: a stage map with three difficulties</li>
+          <li data-t="s4.c">Cube: combine six items into one of higher rarity</li>
+          <li data-t="s4.d">Settings: launch with Windows, display scale, always on top</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="stage" id="s5">
+      <div class="panel">
+        <p class="eyebrow pixel" data-t="s5.eyebrow">Portal 2 · Loadout</p>
+        <h2 data-t="s5.title">Skills keyboard</h2>
+        <p class="lead" data-t="s5.lead">Every keycap is a technology I have shipped with. Hover or tap a key.</p>
+        <p class="readout" id="keyReadout" aria-live="polite">&nbsp;</p>
+        <div class="legend" id="legend"></div>
+      </div>
+    </section>
+
+    <section class="stage" id="s6">
+      <div class="panel">
+        <p class="eyebrow pixel" data-t="s6.eyebrow">Journey</p>
+        <h2 data-t="s6.title">The road so far</h2>
+        <ol class="timeline" id="timelineList"></ol>
+      </div>
+    </section>
+
+    <section class="stage" id="s7">
+      <div class="panel">
+        <p class="eyebrow pixel" data-t="s7.eyebrow">Portal 3 · Side quests</p>
+        <h2 data-t="s7.title">Projects</h2>
+        <p class="lead" data-t="s7.lead">Click a floating panel to open its code.</p>
+        <ul class="plist" id="plist"></ul>
+      </div>
+    </section>
+
+    <section class="stage" id="s8">
+      <div class="panel">
+        <p class="eyebrow pixel" data-t="s8.eyebrow">Mini arena</p>
+        <h2 data-t="s8.title">Your turn: click the goblins</h2>
+        <p class="lead" data-t="s8.lead">Each goblin is worth 5 gold. Your gold carries over to the 2D version, where it unlocks perks and skins.</p>
+        <p class="gold-line"><span data-t="s8.gold">Gold</span> <b id="arenaGold">0</b></p>
+        <p class="hint" id="arenaNext"></p>
+        <a class="link" href="../gamedev/" data-t="s8.spend">Spend it in the 2D version →</a>
+      </div>
+    </section>
+
+    <section class="stage" id="s9">
+      <div class="panel">
+        <p class="eyebrow pixel" data-t="s9.eyebrow">Final portal · Party invite</p>
+        <h2 data-t="s9.title">Recruit me into your party</h2>
+        <p class="lead" data-t="s9.lead">Open to full-stack developer and game programmer roles.</p>
+        <a class="mail" id="mail"></a>
+        <div class="cta" id="socials"></div>
+        <a class="btn btn-glow" href="../gamedev/" data-t="to2d">Full 2D version</a>
+      </div>
+    </section>
+  </main>
+
+  <noscript><p class="panel">This preview needs JavaScript and WebGL.</p></noscript>
+  <script src="../content.js"></script>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
