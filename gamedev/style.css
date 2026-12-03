@@ -304,6 +304,13 @@ html[data-theme="light"] .theme-toggle .moon { display: block; }
 .challenge { padding: 22px 24px; display: grid; gap: 8px; align-content: start; }
 .challenge p:last-child { color: var(--muted); font-size: 15px; }
 
+.trailer { margin: 28px 0 8px; }
+.trailer video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid var(--line); background: #000; }
+.trailer .note { margin-top: 8px; }
+.acts { display: grid; gap: 14px; margin: 0 0 48px; }
+.acts figure { margin: 0; }
+.acts img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); background: var(--panel-2); }
+.acts figcaption { font-size: 13px; color: var(--muted); margin-top: 6px; }
 .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 40px 0 24px; }
 .gallery figure { margin: 0; }
 .gallery img { border-radius: 10px; border: 1px solid var(--line); transition: transform .2s; }

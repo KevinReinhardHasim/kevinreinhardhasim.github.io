@@ -95,21 +95,23 @@ window.SITE = {
     tag: { en: "Thesis · Game", id: "Skripsi · Game" },
     title: "Mini Bar Heroes",
     text: {
-      en: "An idle auto-battler that runs as a transparent, always-on-top strip above the Windows taskbar, so a party of heroes keeps fighting while you work.",
-      id: "Game idle auto-battler yang berjalan sebagai pita transparan dan selalu di atas, tepat di atas taskbar Windows, sehingga para hero terus bertarung selagi Anda bekerja."
+      en: "An idle auto-battler set in colonial Batavia that runs as a transparent, always-on-top strip above the Windows taskbar. Sultan Agung, Sultan Ageng, and Kapitan Jonker keep fighting through three acts while you work.",
+      id: "Game idle auto-battler berlatar Batavia masa kolonial yang berjalan sebagai pita transparan dan selalu di atas, tepat di atas taskbar Windows. Sultan Agung, Sultan Ageng, dan Kapitan Jonker terus bertarung melewati tiga babak selagi Anda bekerja."
     },
     points: [
-      { en: "Per-pixel transparency and per-pixel click-through using the Win32 and DWM APIs",
-        id: "Transparansi dan klik tembus per piksel menggunakan Win32 API dan DWM" },
-      { en: "Data-driven balance: every constant traces back to a table in the thesis",
-        id: "Balance berbasis data: setiap konstanta merujuk ke tabel di dokumen skripsi" },
-      { en: "About 13,500 lines of C# in five layers, checked by a headless validator",
-        id: "Sekitar 13.500 baris C# dalam lima lapisan, diperiksa validator tanpa membuka editor" }
+      { en: "Per-pixel transparency and click-through using the Win32 and DWM APIs; the arena sky is fully transparent, so the desktop shows through",
+        id: "Transparansi dan klik tembus per piksel menggunakan Win32 API dan DWM; langit arena tembus sepenuhnya sehingga desktop tetap terlihat" },
+      { en: "Three acts of ten stages, five rarity tiers, Batu Magis gems, Treasure Chests, and a Cube for combining gear, with every balance constant traced to a table in the thesis",
+        id: "Tiga babak berisi sepuluh tahap, lima tingkat kelangkaan, Batu Magis, Peti Harta, dan Kubus untuk menggabungkan perlengkapan; setiap konstanta balance merujuk ke tabel di skripsi" },
+      { en: "An in-game Encyclopedia of gems, heroes, and acts, and a game opacity setting from 20 to 100 percent",
+        id: "Ensiklopedia dalam game untuk Batu Magis, pahlawan, dan babak, serta pengaturan ketebalan game dari 20 sampai 100 persen" },
+      { en: "About 19,900 lines of C# in five layers, checked by a headless validator",
+        id: "Sekitar 19.900 baris C# dalam lima lapisan, diperiksa validator tanpa membuka editor" }
     ],
     tags: ["C#", "Unity 6", "Win32 API", "Game design"],
     link: "gamedev/#featured",
-    linkText: { en: "Read the case study →", id: "Baca studi kasus →" },
-    note: { en: "Source code private until the thesis defense", id: "Kode sumber privat sampai sidang skripsi" }
+    linkText: { en: "Watch the trailer and case study →", id: "Tonton trailer dan studi kasus →" },
+    note: { en: "Thesis defended · game art by Kevin Tanudjaja", id: "Skripsi sudah disidangkan · aset visual oleh Kevin Tanudjaja" }
   },
 
   // ---------- Proyek lain ----------
@@ -118,12 +120,23 @@ window.SITE = {
       tag: { en: "Game · Browser", id: "Game · Browser" },
       title: "Tetr1s",
       text: {
-        en: "Block-stacking game with three modes: the board flips upside down every 7 pieces, a 30-floor dungeon where line clears fight fantasy monsters, and two-player versus on one keyboard. Plays in the browser on laptops and phones.",
-        id: "Game susun balok dengan tiga mode: papan terbalik setiap 7 balok, dungeon 30 lantai tempat menghapus baris berarti menyerang monster fantasi, dan versus dua pemain di satu keyboard. Bisa dimainkan di browser laptop maupun HP."
+        en: "Block-stacking game with three modes: the board flips upside down every 7 pieces, a 30-floor Dungeon where line clears fight ten 3D monsters across three tiers, and two-player Versus on one keyboard. Boards, monsters, and rooms are drawn in 3D with Three.js, with a 2D fallback. Plays in the browser on laptops and phones.",
+        id: "Game susun balok dengan tiga mode: papan terbalik setiap 7 balok, Dungeon 30 lantai tempat menghapus baris berarti menyerang sepuluh monster 3D dalam tiga tingkat, dan Versus dua pemain di satu keyboard. Papan, monster, dan ruangannya digambar 3D dengan Three.js, dengan cadangan 2D. Bisa dimainkan di browser laptop maupun HP."
       },
-      tags: ["JavaScript", "Canvas", "Web Audio", "Game design"],
+      tags: ["JavaScript", "Three.js", "Canvas", "Web Audio"],
       link: "https://github.com/KevinReinhardHasim/tetr1s",
       play: "https://kevinreinhardhasim.github.io/tetr1s/"
+    },
+    {
+      tag: { en: "Game · Browser 3D", id: "Game · Browser 3D" },
+      title: "Catur Kolosal",
+      text: {
+        en: "3D chess in the browser where the pieces are giant stone warrior statues that really fight when they capture, with cinematic cameras and pieces that shatter. Local two-player, a bot with five levels on a hand-written alpha-beta engine, 24 mate puzzles, a 10-lesson tutorial, game history, and an Elo rating against the bot. Every model, texture, and sound is generated in code.",
+        id: "Game catur 3D di browser dengan bidak berupa patung prajurit batu raksasa yang benar-benar bertarung saat memakan lawan, lengkap dengan kamera sinematik dan bidak yang hancur berkeping-keping. Ada mode dua pemain, bot 5 level dengan mesin alpha-beta buatan sendiri, 24 teka-teki skakmat, tutorial 10 pelajaran, riwayat partai, dan rating Elo melawan bot. Semua model, tekstur, dan suara dibuat oleh kode."
+      },
+      tags: ["JavaScript", "Three.js", "Web Workers", "Web Audio"],
+      link: "https://github.com/KevinReinhardHasim/catur-kolosal",
+      play: "https://kevinreinhardhasim.github.io/catur-kolosal/"
     },
     {
       tag: { en: "Full-stack", id: "Full-stack" },
@@ -162,7 +175,7 @@ window.SITE = {
     { group: { en: "Languages", id: "Bahasa pemrograman" },
       items: ["C#", "Java", "JavaScript", "Python", "PHP", "Dart", "C++", "SQL", "HTML / CSS"] },
     { group: { en: "Frameworks and engines", id: "Framework dan engine" },
-      items: ["React", "Java Quarkus", "Unity 6", "Node.js", "Express", "Flutter"] },
+      items: ["React", "Java Quarkus", "Unity 6", "Three.js", "Node.js", "Express", "Flutter"] },
     { group: { en: "Data and DevOps", id: "Data dan DevOps" },
       items: ["PostgreSQL", "MySQL", "MongoDB", "Docker", "Render"] },
     { group: { en: "Tools", id: "Perangkat" },
@@ -186,17 +199,17 @@ window.SITE = {
       gpa: "3.3",
       gpaNote: { en: "current, not final", id: "sementara, belum final" },
       note: {
-        en: "Thesis: Mini Bar Heroes, an idle game that runs as a desktop overlay, built in Unity.",
-        id: "Skripsi: Mini Bar Heroes, game idle yang berjalan sebagai overlay desktop, dibuat dengan Unity."
+        en: "Thesis (defended): Mini Bar Heroes, an idle game that runs as a desktop overlay, built in Unity.",
+        id: "Skripsi (sudah disidangkan): Mini Bar Heroes, game idle yang berjalan sebagai overlay desktop, dibuat dengan Unity."
       }
     }
   ],
 
   // ---------- Statistik (stasiun "Statistik pemain" di dunia 3D) ----------
   stats: [
-    { value: 13500, suffix: "", label: { en: "lines of C# in Mini Bar Heroes", id: "baris C# di Mini Bar Heroes" } },
+    { value: 19900, suffix: "", label: { en: "lines of C# in Mini Bar Heroes", id: "baris C# di Mini Bar Heroes" } },
     { value: 6, suffix: "", label: { en: "months of full-stack internship", id: "bulan magang full-stack" } },
-    { value: 5, suffix: "", label: { en: "shipped projects", id: "proyek selesai" } },
+    { value: 6, suffix: "", label: { en: "shipped projects", id: "proyek selesai" } },
     { value: 3, suffix: "", label: { en: "spoken languages", id: "bahasa dikuasai" } }
   ],
 
@@ -205,7 +218,7 @@ window.SITE = {
     { year: "2023", text: { en: "Started Informatics Engineering at UNTAR", id: "Mulai kuliah Teknik Informatika di UNTAR" } },
     { year: "2024", text: { en: "Joined TEC and DPM", id: "Bergabung dengan TEC dan DPM" } },
     { year: "2026", text: { en: "Full-stack internship at PT Tiga Daya Digital", id: "Magang full-stack di PT Tiga Daya Digital" } },
-    { year: "2026", text: { en: "Thesis: Mini Bar Heroes", id: "Skripsi: Mini Bar Heroes" } },
+    { year: "2026", text: { en: "Thesis defended: Mini Bar Heroes", id: "Sidang skripsi: Mini Bar Heroes" } },
     { year: "2027", text: { en: "Graduation (expected)", id: "Lulus (perkiraan)" } }
   ],
 
@@ -235,7 +248,13 @@ window.SITE = {
               id: "Pada skala tampilan 125%, semua koordinat jendela meleset. Sekarang skrip pengujian menyatakan dirinya DPI-aware sebelum mengukur apa pun." } },
     { title: { en: "Zero English words", id: "Nol kata bahasa Inggris" },
       text: { en: "A validator scans the whole interface and fails the build if a single English word appears on screen.",
-              id: "Sebuah validator memeriksa seluruh antarmuka dan menggagalkan build jika ada satu saja kata bahasa Inggris di layar." } }
+              id: "Sebuah validator memeriksa seluruh antarmuka dan menggagalkan build jika ada satu saja kata bahasa Inggris di layar." } },
+    { title: { en: "The secret boss", id: "Bos rahasia" },
+      text: { en: "On the hardest difficulty of the third act, a rare seal stone can drop. It opens a hidden portal to Mr Rius, a boss made as a tribute to my thesis advisor. Beat him once and the whole interface unlocks a green GameDev theme.",
+              id: "Di tingkat kesulitan tersulit pada babak ketiga, sebuah batu segel langka bisa jatuh. Batu itu membuka portal tersembunyi menuju Mr Rius, bos yang dibuat sebagai penghormatan untuk dosen pembimbing skripsi saya. Kalahkan dia sekali, dan seluruh tampilan mendapat tema hijau GameDev." } },
+    { title: { en: "The blue sky that was never painted", id: "Langit biru yang tidak pernah digambar" },
+      text: { en: "Players saw a faint blue band above the arena. It was the camera's leftover clear colour: Windows adds the colour of fully transparent pixels to whatever is behind the window. Clearing to transparent black made the sky disappear.",
+              id: "Pemain melihat pita biru samar di atas arena. Ternyata itu sisa warna latar kamera: Windows menambahkan warna piksel yang tembus penuh ke apa pun di belakang jendela. Setelah kamera dikosongkan dengan hitam transparan, langitnya hilang." } }
   ],
 
   // ---------- Label dan judul bagian ----------

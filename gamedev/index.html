@@ -73,22 +73,36 @@
       <header class="section-head">
         <p class="pixel small gold" data-i18n="feat.tag">Flagship · Thesis project</p>
         <h2>Mini Bar Heroes</h2>
-        <p class="lead" data-i18n="feat.lead">An idle auto-battler that runs as a transparent, always-on-top strip above the Windows taskbar. Your heroes keep fighting while you keep working.</p>
+        <p class="lead" data-i18n="feat.lead">An idle auto-battler set in colonial Batavia that runs as a transparent, always-on-top strip above the Windows taskbar. Sultan Agung, Sultan Ageng, and Kapitan Jonker keep fighting while you keep working.</p>
       </header>
 
       <div class="desktop" role="img" aria-label="Illustration: the game strip sitting on a Windows desktop above the taskbar">
         <div class="desk-window w1"><div class="desk-bar"><i></i><i></i><i></i><span>report.docx</span></div><div class="desk-lines"><b></b><b></b><b style="width:62%"></b><b></b><b style="width:48%"></b></div></div>
         <div class="desk-window w2"><div class="desk-bar"><i></i><i></i><i></i><span>TaskbarOverlay.cs</span></div><div class="desk-lines code"><b style="width:40%"></b><b style="width:70%"></b><b style="width:55%"></b><b style="width:80%"></b></div></div>
-        <img class="desk-strip" src="../assets/mbh-arena.png" alt="Mini Bar Heroes arena strip with heroes fighting enemies" width="1220" height="180">
+        <img class="desk-strip" src="../assets/mbh-arena.png" alt="Mini Bar Heroes arena strip: three heroes fighting a VOC soldier, with a transparent sky" width="1380" height="348">
         <span class="desk-callout" data-i18n="feat.callout">the game lives here</span>
         <div class="desk-taskbar"><span></span><span></span><span></span><span></span><em>22:51</em></div>
       </div>
 
+      <div class="trailer" id="trailer">
+        <video controls preload="none" playsinline poster="../assets/mbh-trailer-poster.jpg" width="1280" height="720">
+          <source src="../assets/mbh-trailer.mp4" type="video/mp4">
+        </video>
+        <p class="note" data-i18n="feat.trailer">Trailer (1:53). Gameplay captured from the game; music and sound effects from Pixabay.</p>
+      </div>
+
       <div class="facts">
-        <div class="fact"><strong>13.5k</strong><span data-i18n="feat.f1">lines of C#</span></div>
+        <div class="fact"><strong>19.9k</strong><span data-i18n="feat.f1">lines of C#</span></div>
         <div class="fact"><strong>Unity 6</strong><span data-i18n="feat.f2">URP 2D · Input System</span></div>
         <div class="fact"><strong>5</strong><span data-i18n="feat.f3">code layers: Core, Battle, Presentation, Platform, UI</span></div>
-        <div class="fact"><strong>1</strong><span data-i18n="feat.f4">strip, 1220 × 180 px, click-through elsewhere</span></div>
+        <div class="fact"><strong>3</strong><span data-i18n="feat.f4">acts of ten stages; a 690 × 174 px arena at 1x, scalable to 2x</span></div>
+      </div>
+
+      <h3 class="subhead" data-i18n="feat.acts">Three acts</h3>
+      <div class="acts">
+        <figure><img src="../assets/mbh-arena.png" alt="Act 1, Fort Holandia: heroes fighting in front of the fort" loading="lazy" width="1380" height="348"><figcaption data-i18n="act1">Act 1 · Benteng Holandia</figcaption></figure>
+        <figure><img src="../assets/mbh-arena-b2.png" alt="Act 2, Banten Bay: heroes fighting on the beach" loading="lazy" width="1380" height="348"><figcaption data-i18n="act2">Act 2 · Teluk Banten</figcaption></figure>
+        <figure><img src="../assets/mbh-arena-b3.png" alt="Act 3, Pejongkoran: heroes fighting in the village" loading="lazy" width="1380" height="348"><figcaption data-i18n="act3">Act 3 · Pejongkoran</figcaption></figure>
       </div>
 
       <h3 class="subhead" data-i18n="feat.challenges">Engineering challenges</h3>
@@ -96,7 +110,7 @@
         <article class="challenge">
           <p class="pixel small gold">01</p>
           <h4 data-i18n="c1.t">A window you can see through</h4>
-          <p data-i18n="c1.b">Per-pixel transparency via DWM composition, so even half-transparent sprite edges blend with the desktop. That meant D3D11, HDR-off cameras, and grabbing the window handle by process.</p>
+          <p data-i18n="c1.b">Per-pixel transparency via DWM composition, so even half-transparent sprite edges blend with the desktop and the arena sky stays fully clear. That meant D3D11, HDR-off cameras, a transparent-black clear colour, and grabbing the window handle by process.</p>
         </article>
         <article class="challenge">
           <p class="pixel small gold">02</p>
@@ -106,7 +120,7 @@
         <article class="challenge">
           <p class="pixel small gold">03</p>
           <h4 data-i18n="c3.t">Balance you can audit</h4>
-          <p data-i18n="c3.b">Every balance constant in code cites the thesis table it comes from: three hero classes, Portal stages at three difficulties, 7-slot equipment, 6-gem sockets, Cube crafting, and pets.</p>
+          <p data-i18n="c3.b">Every balance constant in code cites the thesis table it comes from: three hero classes, three acts of ten stages at three difficulties, five equipment slots in five rarity tiers, six kinds of Batu Magis gems, Treasure Chests, and Cube crafting.</p>
         </article>
         <article class="challenge">
           <p class="pixel small gold">04</p>
@@ -117,13 +131,14 @@
 
       <div class="gallery">
         <figure><img src="../assets/mbh-status-flat.jpg" alt="Status and Pahlawan windows open above the arena strip" loading="lazy" width="1220" height="780"><figcaption data-i18n="g1">Status and hero windows: stats, equipment, and inventory</figcaption></figure>
-        <figure><img src="../assets/mbh-portal-flat.jpg" alt="Portal window with the stage map" loading="lazy" width="1220" height="780"><figcaption data-i18n="g2">Portal: stage map with three difficulties</figcaption></figure>
-        <figure><img src="../assets/mbh-cube-flat.jpg" alt="Cube window for combining items" loading="lazy" width="1220" height="780"><figcaption data-i18n="g3">Cube: combine six items into one of higher rarity</figcaption></figure>
-        <figure><img src="../assets/mbh-settings-flat.jpg" alt="Settings window with display scale and always-on-top options" loading="lazy" width="1220" height="780"><figcaption data-i18n="g4">Settings: launch with Windows, display scale, always on top</figcaption></figure>
+        <figure><img src="../assets/mbh-portal-flat.jpg" alt="Portal window with the Act 1 map" loading="lazy" width="1220" height="780"><figcaption data-i18n="g2">Portal: each act is a map of ten stages, with a boss on stage 10</figcaption></figure>
+        <figure><img src="../assets/mbh-cube-flat.jpg" alt="Cube window combining six gems" loading="lazy" width="1220" height="780"><figcaption data-i18n="g3">Cube: combine six items of one tier into one of the next tier</figcaption></figure>
+        <figure><img src="../assets/mbh-ensiklopedia-flat.jpg" alt="Encyclopedia window with the Batu Magis collection" loading="lazy" width="1220" height="780"><figcaption data-i18n="g4">Encyclopedia: the Batu Magis collection, plus stories of the heroes and acts</figcaption></figure>
       </div>
 
       <div class="tags"><span>C#</span><span>Unity 6</span><span>URP 2D</span><span>Win32 / DWM</span><span>Editor scripting</span><span>Game design</span></div>
-      <p class="note"><span class="lock" aria-hidden="true">■</span> <span data-i18n="feat.private">Source code stays private until the thesis defense. Walkthroughs are available on request.</span></p>
+      <p class="note" data-i18n="feat.credit">Game art and visual design: Kevin Tanudjaja.</p>
+      <p class="note"><span class="lock" aria-hidden="true">■</span> <span data-i18n="feat.private">Thesis defended. The source code stays private; walkthroughs are available on request.</span></p>
     </section>
 
     <section id="projects" class="section" data-stage="projects">
@@ -135,11 +150,21 @@
         <article class="card wide">
           <p class="card-kind" data-i18n="p0.kind">Game · Browser</p>
           <h3>Tetr1s</h3>
-          <p data-i18n="p0.b">Block-stacking game with three modes: the board flips upside down every 7 pieces, a 30-floor dungeon where line clears fight fantasy monsters, and two-player versus on one keyboard. Plays in the browser on laptops and phones.</p>
-          <div class="tags"><span>JavaScript</span><span>Canvas</span><span>Web Audio</span><span>Game design</span></div>
+          <p data-i18n="p0.b">Block-stacking game with three modes: the board flips upside down every 7 pieces, a 30-floor Dungeon where line clears fight ten 3D monsters across three tiers, and two-player Versus on one keyboard. Boards, monsters, and rooms are drawn in 3D with Three.js, with a 2D fallback. Plays in the browser on laptops and phones.</p>
+          <div class="tags"><span>JavaScript</span><span>Three.js</span><span>Canvas</span><span>Web Audio</span><span>Game design</span></div>
           <div class="card-actions">
             <a class="card-link" href="https://kevinreinhardhasim.github.io/tetr1s/" target="_blank" rel="noopener" data-i18n="play">Play in browser</a>
             <a class="card-link" href="https://github.com/KevinReinhardHasim/tetr1s" target="_blank" rel="noopener" data-i18n="code">View code</a>
+          </div>
+        </article>
+        <article class="card wide">
+          <p class="card-kind" data-i18n="p5.kind">Game · Browser 3D</p>
+          <h3>Catur Kolosal</h3>
+          <p data-i18n="p5.b">3D chess in the browser where the pieces are giant stone warrior statues that really fight when they capture, with cinematic cameras and pieces that shatter. Local two-player, a bot with five levels on a hand-written alpha-beta engine, 24 mate puzzles, a 10-lesson tutorial, game history, and an Elo rating against the bot. Every model, texture, and sound is generated in code.</p>
+          <div class="tags"><span>JavaScript</span><span>Three.js</span><span>Web Workers</span><span>Web Audio</span><span>Game AI</span></div>
+          <div class="card-actions">
+            <a class="card-link" href="https://kevinreinhardhasim.github.io/catur-kolosal/" target="_blank" rel="noopener" data-i18n="play">Play in browser</a>
+            <a class="card-link" href="https://github.com/KevinReinhardHasim/catur-kolosal" target="_blank" rel="noopener" data-i18n="code">View code</a>
           </div>
         </article>
         <article class="card">
@@ -196,7 +221,7 @@
           <p class="slot-title" data-i18n="skills.weapons">Weapons · languages</p>
           <ul class="slots">
             <li tabindex="0" data-used="Mini Bar Heroes">C#</li>
-            <li tabindex="0" data-used="ChefTrack · Express API">JavaScript</li>
+            <li tabindex="0" data-used="Tetr1s · Catur Kolosal · ChefTrack · Express API">JavaScript</li>
             <li tabindex="0" data-used="ChefTrack">PHP</li>
             <li tabindex="0" data-used="Quiz app">Dart</li>
             <li tabindex="0" data-used="ChefTrack">SQL</li>
@@ -207,6 +232,7 @@
           <p class="slot-title" data-i18n="skills.armor">Armor · engines and frameworks</p>
           <ul class="slots">
             <li tabindex="0" data-used="Mini Bar Heroes">Unity 6</li>
+            <li tabindex="0" data-used="Tetr1s · Catur Kolosal">Three.js</li>
             <li tabindex="0" data-used="Express API">Node.js / Express</li>
             <li tabindex="0" data-used="Quiz app">Flutter</li>
           </ul>

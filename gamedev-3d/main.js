@@ -25,7 +25,7 @@ const TEXT = {
     "s3.hint": "Clicks on empty space pass straight through to your desktop.",
     "s4.eyebrow": "Game systems", "s4.title": "Four systems, one cube",
     "s4.a": "Status and hero: stats, equipment, and inventory", "s4.b": "Portal: a stage map with three difficulties",
-    "s4.c": "Cube: combine six items into one of higher rarity", "s4.d": "Settings: launch with Windows, display scale, always on top",
+    "s4.c": "Cube: combine six items into one of higher rarity", "s4.d": "Encyclopedia: the Batu Magis collection and the stories of heroes and acts",
     "s5.eyebrow": "Portal 2 · Loadout", "s5.title": "Skills keyboard",
     "s5.lead": "Every keycap is a technology I have shipped with. Hover or tap a key.",
     "s6.eyebrow": "Journey", "s6.title": "The road so far",
@@ -50,7 +50,7 @@ const TEXT = {
     "s3.hint": "Klik di area kosong langsung diteruskan ke desktop Anda.",
     "s4.eyebrow": "Sistem game", "s4.title": "Empat sistem, satu kubus",
     "s4.a": "Status dan pahlawan: status, equipment, dan inventory", "s4.b": "Portal: peta stage dengan tiga tingkat kesulitan",
-    "s4.c": "Kubus: gabungkan enam barang menjadi satu tingkat lebih tinggi", "s4.d": "Pengaturan: jalan saat Windows menyala, skala tampilan, selalu di atas",
+    "s4.c": "Kubus: gabungkan enam barang menjadi satu tingkat lebih tinggi", "s4.d": "Ensiklopedia: koleksi Batu Magis serta kisah para pahlawan dan babak",
     "s5.eyebrow": "Portal 2 · Perlengkapan", "s5.title": "Keyboard keahlian",
     "s5.lead": "Setiap tombol adalah teknologi yang sudah saya pakai. Arahkan kursor atau ketuk sebuah tombol.",
     "s6.eyebrow": "Perjalanan", "s6.title": "Jalan sejauh ini",
@@ -533,7 +533,8 @@ async function build() {
   function buildPanels() {
     panels.forEach((p) => { scene.remove(p.mesh); p.mesh.material.map.dispose(); });
     panels.length = 0;
-    SITE.projects.forEach((p, i) => {
+    // The wall holds four panels; the full list stays in the side panel (#plist).
+    SITE.projects.slice(0, 4).forEach((p, i) => {
       const mesh = new THREE.Mesh(new THREE.PlaneGeometry(2.6, 1.625), new THREE.MeshBasicMaterial({ map: projectTexture(p), transparent: true, toneMapped: false, side: THREE.DoubleSide }));
       // 2x2 wall of panels inside the same area the camera frames for this station.
       const spot = [[3.6, 3.45, -83.5], [6.5, 3.45, -82.8], [3.6, 1.5, -83.5], [6.5, 1.5, -82.8]][i % 4];
@@ -693,8 +694,8 @@ async function build() {
 
   /* Station: the systems cube */
   const cubeMats = [];
-  const sideImgs = shotImgs.concat([await loadImage("../assets/mbh-settings-flat.jpg")]);
-  const crop = [0.02, 0.36, 0.36, 0.36];
+  const sideImgs = shotImgs.concat([await loadImage("../assets/mbh-ensiklopedia-flat.jpg")]);
+  const crop = [0.18, 0.18, 0.18, 0.18];
   sideImgs.forEach((img, i) => {
     if (!img) { cubeMats.push(new THREE.MeshStandardMaterial({ color: 0x1a1631 })); return; }
     const tx = new THREE.Texture(img);
